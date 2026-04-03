@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SourceFileCollection xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Profile>Reach</Profile>
+  <Platform>DesktopGL</Platform>
+  <Config />
+  <SourceFiles>
+    <File>/home/carlos/RiderProjects/SpaceInvadersClone/SpaceInvadersClone/Content/Fonts/Arial.spritefont</File>
+    <File>/home/carlos/RiderProjects/SpaceInvadersClone/SpaceInvadersClone/Content/Sprites/background.png</File>
+    <File>/home/carlos/RiderProjects/SpaceInvadersClone/SpaceInvadersClone/Content/Sprites/bgCongrats.png</File>
+    <File>/home/carlos/RiderProjects/SpaceInvadersClone/SpaceInvadersClone/Content/Sprites/bgGameOver.png</File>
+    <File>/home/carlos/RiderProjects/SpaceInvadersClone/SpaceInvadersClone/Content/Sprites/bgOpening.png</File>
+    <File>/home/carlos/RiderProjects/SpaceInvadersClone/SpaceInvadersClone/Content/Sprites/block.png</File>
+    <File>/home/carlos/RiderProjects/SpaceInvadersClone/SpaceInvadersClone/Content/Sprites/green.png</File>
+    <File>/home/carlos/RiderProjects/SpaceInvadersClone/SpaceInvadersClone/Content/Sprites/player.png</File>
+    <File>/home/carlos/RiderProjects/SpaceInvadersClone/SpaceInvadersClone/Content/Sprites/projectile.png</File>
+    <File>/home/carlos/RiderProjects/SpaceInvadersClone/SpaceInvadersClone/Content/Sprites/red.png</File>
+    <File>/home/carlos/RiderProjects/SpaceInvadersClone/SpaceInvadersClone/Content/Sprites/yellow.png</File>
+  </SourceFiles>
+  <DestFiles>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+  </DestFiles>
+</SourceFileCollection>
